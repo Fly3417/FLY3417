@@ -86,26 +86,31 @@
   <p style="font-size: 1.3em; font-weight: bold;">📊 GitHub Analytics</p>
   
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&v=3" alt="GitHub Stats" height="150" />
-    <img src="https://streak-stats.demolab.com/?user=Fly3417&theme=nightowl&hide_border=true&v=3" alt="GitHub Streak" height="150" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&v=5" alt="GitHub Stats" height="150" />
+    <img src="https://streak-stats.demolab.com/?user=Fly3417&theme=nightowl&hide_border=true&v=5" alt="GitHub Streak" height="150" />
   </p>
   
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8&v=3" alt="Top Languages" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8&v=5" alt="Top Languages" />
   </p>
 
   <br>
 
-  <p style="font-size: 1.3em; font-weight: bold;">🏆 GitHub Trophies</p>
+  <p style="font-size: 1.3em; font-weight: bold;">📋 Profile Summary</p>
   <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=Fly3417&theme=nightowl&no-frame=true&column=7&margin-w=4" alt="GitHub Trophies" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fly3417&theme=nightowl" alt="Profile Details" width="100%" />
+  </p>
+  <p align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Fly3417&theme=nightowl" alt="Repos Per Language" height="150" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Fly3417&theme=nightowl" alt="Most Commit Language" height="150" />
   </p>
 
   <br>
 
   <p style="font-size: 1.3em; font-weight: bold;">📈 Activity Graph</p>
   <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fly3417&theme=nightowl&hide_border=true&area=true&v=3" alt="GitHub Activity Graph" width="100%" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Fly3417&theme=nightowl" alt="Stats" height="150" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Fly3417&theme=nightowl&utcOffset=7" alt="Productive Time" height="150" />
   </p>
 
   <br>
@@ -117,13 +122,6 @@
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fly3417/Fly3417/pacman-output/pacman-contribution-graph.svg">
       <img alt="github-contribution-pacman" src="https://raw.githubusercontent.com/Fly3417/Fly3417/pacman-output/pacman-contribution-graph-dark.svg">
     </picture>
-  </p>
-
-  <br>
-  
-  <p style="font-size: 1.3em; font-weight: bold;">⏱️ Productive Time</p>
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Fly3417&theme=radical&utcOffset=7" alt="Productive Time" />
   </p>
 
   <br>
