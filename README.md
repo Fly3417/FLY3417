@@ -86,12 +86,26 @@
   <p style="font-size: 1.3em; font-weight: bold;">📊 GitHub Analytics</p>
   
   <p align="center">
-    <img src="https://github-readme-stats.shion.dev/api?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&v=35" alt="GitHub Stats" height="150" />
-    <img src="https://streak-stats.demolab.com/?user=Fly3417&theme=nightowl&hide_border=true&v=35" alt="GitHub Streak" height="150" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&v=3" alt="GitHub Stats" height="150" />
+    <img src="https://streak-stats.demolab.com/?user=Fly3417&theme=nightowl&hide_border=true&v=3" alt="GitHub Streak" height="150" />
   </p>
   
   <p align="center">
-    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8&v=35" alt="Top Languages" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8&v=3" alt="Top Languages" />
+  </p>
+
+  <br>
+
+  <p style="font-size: 1.3em; font-weight: bold;">🏆 GitHub Trophies</p>
+  <p align="center">
+    <img src="https://github-profile-trophy.vercel.app/?username=Fly3417&theme=nightowl&no-frame=true&column=7&margin-w=4" alt="GitHub Trophies" />
+  </p>
+
+  <br>
+
+  <p style="font-size: 1.3em; font-weight: bold;">📈 Activity Graph</p>
+  <p align="center">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fly3417&theme=nightowl&hide_border=true&area=true&v=3" alt="GitHub Activity Graph" width="100%" />
   </p>
 
   <br>
