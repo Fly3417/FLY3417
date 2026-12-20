@@ -15,7 +15,7 @@
     <img src="https://komarev.com/ghpvc/?username=fly3417&label=Visitors&color=00FF00&style=flat-square" alt="Visitors" />
   </p>
 
-  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="divider" />
 
   <p style="font-size: 1.3em; font-weight: bold;">💻 Tech Stack</p>
 
@@ -67,7 +67,7 @@
     <img src="https://img.shields.io/badge/tampermonkey-%2300485B.svg?style=flat-square&logo=tampermonkey&logoColor=white" />
   </p>
 
-  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="divider" />
 
   <p style="font-size: 1.3em; font-weight: bold;">📊 GitHub Analytics</p>
 
@@ -80,7 +80,7 @@
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8&v=6" alt="Top Languages" />
   </p>
 
-  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="divider" />
 
   <p style="font-size: 1.3em; font-weight: bold;">🎮 Contribution Arcade</p>
   <p align="center">
@@ -91,14 +91,14 @@
     </picture>
   </p>
 
-  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="divider" />
 
   <p style="font-size: 1.3em; font-weight: bold;">⏱️ Productive Time</p>
   <p align="center">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Fly3417&theme=nightowl&utcOffset=7" alt="Productive Time" />
   </p>
 
-  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="divider" />
 
   <p style="font-size: 1.3em; font-weight: bold;">🎧 Now Playing</p>
   <p align="center">
@@ -107,7 +107,7 @@
     </a>
   </p>
 
-  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="divider" />
 
   <p style="font-size: 1.3em; font-weight: bold;">👤 About Me</p>
   <p align="center">
