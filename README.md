@@ -1,14 +1,8 @@
 <div align="center">
 
-  <p align="center">
-    <img src="https://raw.githubusercontent.com/Fly3417/Fly3417/main/assets/profile.svg" alt="animated ascii profile card" width="100%" />
-  </p>
+  <img src="https://raw.githubusercontent.com/Fly3417/Fly3417/main/assets/profile.svg" alt="animated ascii profile card" width="100%" />
 
-  <br>
-
-  <p align="center">
-    <img src="https://raw.githubusercontent.com/Fly3417/Fly3417/main/assets/progress-bar.svg?v=2" width="100%" />
-  </p>
+  <img src="https://raw.githubusercontent.com/Fly3417/Fly3417/main/assets/progress-bar.svg?v=2" width="100%" />
 
   <br>
 
@@ -21,14 +15,10 @@
     <img src="https://komarev.com/ghpvc/?username=fly3417&label=Visitors&color=00FF00&style=flat-square" alt="Visitors" />
   </p>
 
-  <br>
-  
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="divider" />
-  
-  <br>
+  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
 
   <p style="font-size: 1.3em; font-weight: bold;">💻 Tech Stack</p>
-  
+
   <p align="center">
     <i>Languages & Scripting</i><br>
     <img src="https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white" />
@@ -77,43 +67,20 @@
     <img src="https://img.shields.io/badge/tampermonkey-%2300485B.svg?style=flat-square&logo=tampermonkey&logoColor=white" />
   </p>
 
-  <br>
-  
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%" alt="divider" />
-  
-  <br>
+  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
 
   <p style="font-size: 1.3em; font-weight: bold;">📊 GitHub Analytics</p>
-  
+
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&v=5" alt="GitHub Stats" height="150" />
-    <img src="https://streak-stats.demolab.com/?user=Fly3417&theme=nightowl&hide_border=true&v=5" alt="GitHub Streak" height="150" />
-  </p>
-  
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8&v=5" alt="Top Languages" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&v=6" alt="GitHub Stats" height="150" />
+    <img src="https://streak-stats.demolab.com/?user=Fly3417&theme=nightowl&hide_border=true&v=6" alt="GitHub Streak" height="150" />
   </p>
 
-  <br>
-
-  <p style="font-size: 1.3em; font-weight: bold;">📋 Profile Summary</p>
   <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fly3417&theme=nightowl" alt="Profile Details" width="100%" />
-  </p>
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Fly3417&theme=nightowl" alt="Repos Per Language" height="150" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Fly3417&theme=nightowl" alt="Most Commit Language" height="150" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fly3417&theme=nightowl&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8&v=6" alt="Top Languages" />
   </p>
 
-  <br>
-
-  <p style="font-size: 1.3em; font-weight: bold;">📈 Activity Graph</p>
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Fly3417&theme=nightowl" alt="Stats" height="150" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Fly3417&theme=nightowl&utcOffset=7" alt="Productive Time" height="150" />
-  </p>
-
-  <br>
+  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
 
   <p style="font-size: 1.3em; font-weight: bold;">🎮 Contribution Arcade</p>
   <p align="center">
@@ -124,7 +91,14 @@
     </picture>
   </p>
 
-  <br>
+  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
+
+  <p style="font-size: 1.3em; font-weight: bold;">⏱️ Productive Time</p>
+  <p align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Fly3417&theme=nightowl&utcOffset=7" alt="Productive Time" />
+  </p>
+
+  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
 
   <p style="font-size: 1.3em; font-weight: bold;">🎧 Now Playing</p>
   <p align="center">
@@ -133,7 +107,7 @@
     </a>
   </p>
 
-  <br>
+  <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8A2BE2, #00FF00, #8A2BE2, transparent); width: 85%;" />
 
   <p style="font-size: 1.3em; font-weight: bold;">👤 About Me</p>
   <p align="center">
@@ -142,13 +116,11 @@
     <img src="https://img.shields.io/badge/Interest-Hardware_Hacking-8A2BE2?style=flat-square" />
     <img src="https://img.shields.io/badge/Loves-ESP32_&_Flipper_Zero-8A2BE2?style=flat-square" />
   </p>
-  
+
   <p align="center" style="font-size: 13px; color: #8b949e;">
     <i>Building lightweight security automation tools (Node.js & Python) for Termux/Linux.</i>
   </p>
 
-  <br>
-  
   <p style="font-family: monospace; color: #00FF00; background-color: #0D1117; padding: 10px; border-radius: 5px; display: inline-block;">
     > "Build to understand. Break to secure. Automate to scale."_
   </p>
