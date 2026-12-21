@@ -112,8 +112,8 @@
   <p style="font-size: 1.3em; font-weight: bold;">👤 About Me</p>
   <p align="center">
     <img src="https://img.shields.io/badge/Role-Solo_Developer-8A2BE2?style=flat-square" />
-    <img src="https://img.shields.io/badge/Focus-Cyber_Enthusiast-8A2BE2?style=flat-square" />
-    <img src="https://img.shields.io/badge/Interest-Hardware_Hacking-8A2BE2?style=flat-square" />
+    <img src="https://img.shields.io/badge/Focus-Cyber_Security-8A2BE2?style=flat-square" />
+    <img src="https://img.shields.io/badge/Interest-Hacking-8A2BE2?style=flat-square" />
     <img src="https://img.shields.io/badge/Loves-ESP32_&_Flipper_Zero-8A2BE2?style=flat-square" />
   </p>
 
